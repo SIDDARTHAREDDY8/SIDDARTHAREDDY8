@@ -22,3 +22,7 @@
 - [crewAIInc/crewAI#8031](https://github.com/crewAIInc/crewAI/pull/8031) — fixed `crewai test` misaligning evaluation rows when the iteration count is not three
 - [lancedb/lancedb#4323](https://github.com/lancedb/lancedb/pull/4323) — let `lancedb.blob()` set blob tier thresholds in the Python and Rust APIs
 - [wasp-lang/wasp#4903](https://github.com/wasp-lang/wasp/pull/4903) — validate the raw project name in `wasp new` so invalid names are rejected before scaffolding (fixes #4763)
+- [vllm-project/vllm#64390](https://github.com/vllm-project/vllm/pull/64390) — Rust vllm-bench now fails fast on --max-concurrency 0 instead of hanging
+- [gazebosim/gz-msgs#645](https://github.com/gazebosim/gz-msgs/pull/645) — Python test uses only build-directory artifacts for PYTHONPATH
+- [onnx/onnx#8689](https://github.com/onnx/onnx/pull/8689) — do not resolve in-memory model external data against cwd
+- [opencv/opencv#30797](https://github.com/opencv/opencv/pull/30797) — read distCoeffs in standard order in initWideAngleProjMap
