@@ -2,7 +2,7 @@
 
 ### My Open Source Contributions
 
-**Merged**
+**Merged (27/50)**
 - [realsenseai/librealsense#15865](https://github.com/realsenseai/librealsense/pull/15865) — parse advanced-mode JSON floats with the classic locale so comma-decimal locales no longer truncate fractional values
 - [onnx/onnx#8486](https://github.com/onnx/onnx/pull/8486) — fix Slice shape inference aborting the process (SIGABRT)
 - [lancedb/lancedb#4233](https://github.com/lancedb/lancedb/pull/4233) — gate remote job error construction behind the `remote` feature so lancedb builds without it
@@ -13,7 +13,7 @@
 - [onnx/onnx#8473](https://github.com/onnx/onnx/pull/8473) — fixed reversed gradient direction in the TrainingInfoProto comment
 - [dora-rs/dora#3500](https://github.com/dora-rs/dora/pull/3500) — fixed ros2-bridge serializing omitted variable-length sequence fields as non-empty defaults
 - [microsoft/onnxruntime#32588](https://github.com/microsoft/onnxruntime/pull/32588) — moved `kCutlassSafeMaskFilterValue` outside `USE_MEMORY_EFFICIENT_ATTENTION`
-- [tracel-ai/burn/pull/5664](https://github.com/tracel-ai/burn/pull/5664) — fixed burn-store's PyTorch reader dropping tensors stored inside lists
+- [tracel-ai/burn#5664](https://github.com/tracel-ai/burn/pull/5664) — fixed burn-store's PyTorch reader dropping tensors stored inside lists
 - [axolotl-ai-cloud/axolotl#4048](https://github.com/axolotl-ai-cloud/axolotl/pull/4048) — fixed `axolotl train` rejecting HTTPS config URLs the CLI docs say are supported
 - [dora-rs/dora#3515](https://github.com/dora-rs/dora/pull/3515) — credited contributor: flagged edge cases in `dora new` name validation, implemented and merged with credit
 - [robocurve/inspect-robots#450](https://github.com/robocurve/inspect-robots/pull/450) — warn when no scene completed cleanly instead of reporting a silent success
@@ -26,3 +26,8 @@
 - [gazebosim/gz-msgs#645](https://github.com/gazebosim/gz-msgs/pull/645) — Python test uses only build-directory artifacts for PYTHONPATH
 - [onnx/onnx#8689](https://github.com/onnx/onnx/pull/8689) — do not resolve in-memory model external data against cwd
 - [opencv/opencv#30797](https://github.com/opencv/opencv/pull/30797) — read distCoeffs in standard order in initWideAngleProjMap
+- [Cotal-AI/Cotal#8821](https://github.com/Cotal-AI/Cotal/pull/8821) — fix workflow simulation silently ignoring misspelled clock settings
+- [amd/gaia#8737](https://github.com/amd/gaia/pull/8737) — fix query_documents ranking any keyword hit above every semantic match, and slowing down at scale
+- [roboflow/rf-detr#1755](https://github.com/roboflow/rf-detr/pull/1755) — fix 16-bit grayscale PNGs being silently clipped to white in predict() and training
+- [EleutherAI/gpt-neox#1512](https://github.com/EleutherAI/gpt-neox/pull/1512) — fix HFTokenizer silently using None as the EOD token when the tokenizer has no <|endoftext|>
+- [MervinPraison/PraisonAI#6769](https://github.com/MervinPraison/PraisonAI/pull/6769) — fix framework='ag2' failing to run (AG2Adapter was a stub and the run path was removed)
