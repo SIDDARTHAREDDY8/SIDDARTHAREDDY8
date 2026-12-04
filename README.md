@@ -2,7 +2,7 @@
 
 ### My Open Source Contributions
 
-**Merged (27/50)**
+**Merged (31/50)**
 - [realsenseai/librealsense#15865](https://github.com/realsenseai/librealsense/pull/15865) — parse advanced-mode JSON floats with the classic locale so comma-decimal locales no longer truncate fractional values
 - [onnx/onnx#8486](https://github.com/onnx/onnx/pull/8486) — fix Slice shape inference aborting the process (SIGABRT)
 - [lancedb/lancedb#4233](https://github.com/lancedb/lancedb/pull/4233) — gate remote job error construction behind the `remote` feature so lancedb builds without it
