@@ -1,8 +1,19 @@
 # Hi, I'm Siddartha Reddy 👋
 
+Software engineer building production AI systems, focused on robot learning — vision-language-action models, manipulation, benchmarks, and failure modes. I dissect robotics/AI research daily and write **Backprop Weekly** on [LinkedIn](https://www.linkedin.com/in/siddarthareddy9).
+
 ### My Open Source Contributions
 
-**Merged (31/50)**
+**Merged (37/50)**
+- [foxglove/mcap#1980](https://github.com/foxglove/mcap/pull/1980) — ROS 2 array fields accept NumPy/array-like types (0-D/ND, bytearray/memoryview, complex validation) in Python serialization
+- [FalkorDB/GraphRAG-SDK#475](https://github.com/FalkorDB/GraphRAG-SDK/pull/475) — contextual document token limit now respects a custom chunker tokenizer
+- [ros2/geometry2#1023](https://github.com/ros2/geometry2/pull/1023) — fix lookup/insert race in BufferCore frame maps
+- [tesseract-robotics/tesseract_nanobind#477](https://github.com/tesseract-robotics/tesseract_nanobind/pull/477) — importing planning alone no longer prints a nanobind leak report at exit
+- [roboflow/rf-detr#1770](https://github.com/roboflow/rf-detr/pull/1770) — rotation in `aug_config` is applied before the square resize, as intended
+- [ArcadeData/arcadedb#15179](https://github.com/ArcadeData/arcadedb/pull/15179) — LSM_VECTOR EUCLIDEAN ranking distinguishes very close vectors instead of collapsing them
+- [Arize-ai/phoenix#18214](https://github.com/Arize-ai/phoenix/pull/18214) — cancelling a playground run now closes the stream instead of orphaning the inner task
+- [onnx/tensorflow-onnx#2537](https://github.com/onnx/tensorflow-onnx/pull/2537) — TFLite FULLY_CONNECTED with keep_num_dims=False no longer loses its bias
+- [tonyzedginidze/awesome-opensource-ai#804](https://github.com/tonyzedginidze/awesome-opensource-ai/pull/804) — added fitcheck and guidelint to the registry
 - [realsenseai/librealsense#15865](https://github.com/realsenseai/librealsense/pull/15865) — parse advanced-mode JSON floats with the classic locale so comma-decimal locales no longer truncate fractional values
 - [onnx/onnx#8486](https://github.com/onnx/onnx/pull/8486) — fix Slice shape inference aborting the process (SIGABRT)
 - [lancedb/lancedb#4233](https://github.com/lancedb/lancedb/pull/4233) — gate remote job error construction behind the `remote` feature so lancedb builds without it
