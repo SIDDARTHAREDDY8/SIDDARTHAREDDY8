@@ -4,7 +4,8 @@ Software engineer building production AI systems, focused on robot learning — 
 
 ### My Open Source Contributions
 
-**Merged (37/50)**
+**Merged (38/50)**
+- [lancedb/lancedb#5211](https://github.com/lancedb/lancedb/pull/5211) — embedding image downloads enforce timeout, size limits, and HTTP(S) scheme validation across redirects
 - [foxglove/mcap#1980](https://github.com/foxglove/mcap/pull/1980) — ROS 2 array fields accept NumPy/array-like types (0-D/ND, bytearray/memoryview, complex validation) in Python serialization
 - [FalkorDB/GraphRAG-SDK#475](https://github.com/FalkorDB/GraphRAG-SDK/pull/475) — contextual document token limit now respects a custom chunker tokenizer
 - [ros2/geometry2#1023](https://github.com/ros2/geometry2/pull/1023) — fix lookup/insert race in BufferCore frame maps
