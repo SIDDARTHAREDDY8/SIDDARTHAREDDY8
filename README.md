@@ -4,7 +4,8 @@ Software engineer building production AI systems, focused on robot learning — 
 
 ### My Open Source Contributions
 
-**Merged (38/50)**
+**Merged (39/50)**
+- [gazebosim/gz-msgs#662](https://github.com/gazebosim/gz-msgs/pull/662) — gz_msgs_generate_messages_lib docs corrected: it generates a shared, not static, library
 - [lancedb/lancedb#5211](https://github.com/lancedb/lancedb/pull/5211) — embedding image downloads enforce timeout, size limits, and HTTP(S) scheme validation across redirects
 - [foxglove/mcap#1980](https://github.com/foxglove/mcap/pull/1980) — ROS 2 array fields accept NumPy/array-like types (0-D/ND, bytearray/memoryview, complex validation) in Python serialization
 - [FalkorDB/GraphRAG-SDK#475](https://github.com/FalkorDB/GraphRAG-SDK/pull/475) — contextual document token limit now respects a custom chunker tokenizer
