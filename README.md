@@ -4,7 +4,8 @@ Software engineer building production AI systems, focused on robot learning — 
 
 ### My Open Source Contributions
 
-**Merged (39/50)**
+**Merged (40/50)**
+- [ros2/rcl#1378](https://github.com/ros2/rcl/pull/1378) — fix unaligned `size_t` load in type-hash key computation (UBSan) via `memcpy`
 - [gazebosim/gz-msgs#662](https://github.com/gazebosim/gz-msgs/pull/662) — gz_msgs_generate_messages_lib docs corrected: it generates a shared, not static, library
 - [lancedb/lancedb#5211](https://github.com/lancedb/lancedb/pull/5211) — embedding image downloads enforce timeout, size limits, and HTTP(S) scheme validation across redirects
 - [foxglove/mcap#1980](https://github.com/foxglove/mcap/pull/1980) — ROS 2 array fields accept NumPy/array-like types (0-D/ND, bytearray/memoryview, complex validation) in Python serialization
