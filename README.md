@@ -4,7 +4,8 @@ Software engineer building production AI systems, focused on robot learning — 
 
 ### My Open Source Contributions
 
-**Merged (40/50)**
+**Merged (41/50)**
+- [HodeTech/ForgeLM#1078](https://github.com/HodeTech/ForgeLM/pull/1078) — standalone adapter `--merge` now pins the configured Hub base-model revision instead of loading the moving default branch (maintainer extended revision pinning across post-training loaders)
 - [ros2/rcl#1378](https://github.com/ros2/rcl/pull/1378) — fix unaligned `size_t` load in type-hash key computation (UBSan) via `memcpy`
 - [gazebosim/gz-msgs#662](https://github.com/gazebosim/gz-msgs/pull/662) — gz_msgs_generate_messages_lib docs corrected: it generates a shared, not static, library
 - [lancedb/lancedb#5211](https://github.com/lancedb/lancedb/pull/5211) — embedding image downloads enforce timeout, size limits, and HTTP(S) scheme validation across redirects
