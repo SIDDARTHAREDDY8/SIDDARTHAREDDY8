@@ -4,7 +4,8 @@ Software engineer building production AI systems, focused on robot learning — 
 
 ### My Open Source Contributions
 
-**Merged (42/50)**
+**Merged (43/50)**
+- [RobotWebTools/roslibjs#1316](https://github.com/RobotWebTools/roslibjs/pull/1316) — `Topic.unsubscribe()` without a callback now removes all message listeners, so re-subscribing no longer revives stale callbacks
 - [pybind/pybind11#6341](https://github.com/pybind/pybind11/pull/6341) — nested classes' `tp_name` now includes the enclosing class (`module.Outer.Inner`), so CPython error messages name the right type
 - [HodeTech/ForgeLM#1078](https://github.com/HodeTech/ForgeLM/pull/1078) — standalone adapter `--merge` now pins the configured Hub base-model revision instead of loading the moving default branch (maintainer extended revision pinning across post-training loaders)
 - [ros2/rcl#1378](https://github.com/ros2/rcl/pull/1378) — fix unaligned `size_t` load in type-hash key computation (UBSan) via `memcpy`
