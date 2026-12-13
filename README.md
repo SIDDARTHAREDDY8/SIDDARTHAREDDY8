@@ -4,7 +4,8 @@ Software engineer building production AI systems, focused on robot learning — 
 
 ### My Open Source Contributions
 
-**Merged (43/50)**
+**Merged (44/50)**
+- [milvus-io/milvus#53957](https://github.com/milvus-io/milvus/pull/53957) — `GOTRACEBACK` is now configurable (defaults to `all` instead of unconditional `crash`), so panics no longer force core dumps that slow pod restarts
 - [RobotWebTools/roslibjs#1316](https://github.com/RobotWebTools/roslibjs/pull/1316) — `Topic.unsubscribe()` without a callback now removes all message listeners, so re-subscribing no longer revives stale callbacks
 - [pybind/pybind11#6341](https://github.com/pybind/pybind11/pull/6341) — nested classes' `tp_name` now includes the enclosing class (`module.Outer.Inner`), so CPython error messages name the right type
 - [HodeTech/ForgeLM#1078](https://github.com/HodeTech/ForgeLM/pull/1078) — standalone adapter `--merge` now pins the configured Hub base-model revision instead of loading the moving default branch (maintainer extended revision pinning across post-training loaders)
