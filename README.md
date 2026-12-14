@@ -4,7 +4,8 @@ Software engineer building production AI systems, focused on robot learning — 
 
 ### My Open Source Contributions
 
-**Merged (44/50)**
+**Merged (45/50)**
+- [gazebosim/gz-math#885](https://github.com/gazebosim/gz-math/pull/885) — `Vector2/3/4::operator<` now defines a strict weak (lexicographic) ordering instead of returning true in both directions, so vectors can be used safely in ordered containers
 - [milvus-io/milvus#53957](https://github.com/milvus-io/milvus/pull/53957) — `GOTRACEBACK` is now configurable (defaults to `all` instead of unconditional `crash`), so panics no longer force core dumps that slow pod restarts
 - [RobotWebTools/roslibjs#1316](https://github.com/RobotWebTools/roslibjs/pull/1316) — `Topic.unsubscribe()` without a callback now removes all message listeners, so re-subscribing no longer revives stale callbacks
 - [pybind/pybind11#6341](https://github.com/pybind/pybind11/pull/6341) — nested classes' `tp_name` now includes the enclosing class (`module.Outer.Inner`), so CPython error messages name the right type
