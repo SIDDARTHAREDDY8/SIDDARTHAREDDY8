@@ -4,7 +4,8 @@ Software engineer building production AI systems, focused on robot learning — 
 
 ### My Open Source Contributions
 
-**Merged (46/50)**
+**Merged (47/50)**
+- [pybind/pybind11#6352](https://github.com/pybind/pybind11/pull/6352) — buffer format comparison now accepts native byte-order prefixes (e.g. ctypes `<i`), so `bind_vector` construction from ctypes arrays no longer fails with a format mismatch
 - [realsenseai/librealsense#15993](https://github.com/realsenseai/librealsense/pull/15993) — guard against a null sensor-options snapshot when opening truncated .db3 recordings, so playback no longer segfaults
 - [gazebosim/gz-math#885](https://github.com/gazebosim/gz-math/pull/885) — `Vector2/3/4::operator<` now defines a strict weak (lexicographic) ordering instead of returning true in both directions, so vectors can be used safely in ordered containers
 - [milvus-io/milvus#53957](https://github.com/milvus-io/milvus/pull/53957) — `GOTRACEBACK` is now configurable (defaults to `all` instead of unconditional `crash`), so panics no longer force core dumps that slow pod restarts
