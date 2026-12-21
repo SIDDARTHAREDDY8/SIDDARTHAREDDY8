@@ -4,7 +4,8 @@ Software engineer building production AI systems, focused on robot learning — 
 
 ### My Open Source Contributions
 
-**Merged (48/50)**
+**Merged (49/50)**
+- [comet-ml/opik#8430](https://github.com/comet-ml/opik/pull/8430) — Python SDK trace-thread pagination now cursors on `thread_model_id` instead of `TraceThread.id`, so paging returns every thread once instead of repeating page 1 (maintainer dropped the backend files and verified on a real project)
 - [k2-fsa/sherpa-onnx#4378](https://github.com/k2-fsa/sherpa-onnx/pull/4378) — offline transducer model now verifies `vocab_size` against the joiner output width at load time, so a mismatched model pack fails fast instead of reading out of bounds during greedy decoding
 - [pybind/pybind11#6352](https://github.com/pybind/pybind11/pull/6352) — buffer format comparison now accepts native byte-order prefixes (e.g. ctypes `<i`), so `bind_vector` construction from ctypes arrays no longer fails with a format mismatch
 - [realsenseai/librealsense#15993](https://github.com/realsenseai/librealsense/pull/15993) — guard against a null sensor-options snapshot when opening truncated .db3 recordings, so playback no longer segfaults
