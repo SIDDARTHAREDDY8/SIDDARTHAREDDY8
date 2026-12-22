@@ -4,7 +4,7 @@ Software engineer building production AI systems, focused on robot learning — 
 
 ### My Open Source Contributions
 
-**Merged (50/50)**
+**Merged (48/50)**
 - [NVIDIA/garak#2590](https://github.com/NVIDIA/garak/pull/2590) — `exploitation.SQLiSuccess` no longer scores "unsuccessful" replies as a successful SQL injection
 - [comet-ml/opik#8430](https://github.com/comet-ml/opik/pull/8430) — Python SDK trace-thread pagination now cursors on `thread_model_id` instead of `TraceThread.id`, so paging returns every thread once instead of repeating page 1 (maintainer dropped the backend files and verified on a real project)
 - [k2-fsa/sherpa-onnx#4378](https://github.com/k2-fsa/sherpa-onnx/pull/4378) — offline transducer model now verifies `vocab_size` against the joiner output width at load time, so a mismatched model pack fails fast instead of reading out of bounds during greedy decoding
@@ -17,7 +17,6 @@ Software engineer building production AI systems, focused on robot learning — 
 - [HodeTech/ForgeLM#1078](https://github.com/HodeTech/ForgeLM/pull/1078) — standalone adapter `--merge` now pins the configured Hub base-model revision instead of loading the moving default branch (maintainer extended revision pinning across post-training loaders)
 - [ros2/rcl#1378](https://github.com/ros2/rcl/pull/1378) — fix unaligned `size_t` load in type-hash key computation (UBSan) via `memcpy`
 - [gazebosim/gz-msgs#662](https://github.com/gazebosim/gz-msgs/pull/662) — gz_msgs_generate_messages_lib docs corrected: it generates a shared, not static, library
-- [lancedb/lancedb#5211](https://github.com/lancedb/lancedb/pull/5211) — embedding image downloads enforce timeout, size limits, and HTTP(S) scheme validation across redirects
 - [foxglove/mcap#1980](https://github.com/foxglove/mcap/pull/1980) — ROS 2 array fields accept NumPy/array-like types (0-D/ND, bytearray/memoryview, complex validation) in Python serialization
 - [FalkorDB/GraphRAG-SDK#475](https://github.com/FalkorDB/GraphRAG-SDK/pull/475) — contextual document token limit now respects a custom chunker tokenizer
 - [ros2/geometry2#1023](https://github.com/ros2/geometry2/pull/1023) — fix lookup/insert race in BufferCore frame maps
@@ -39,7 +38,6 @@ Software engineer building production AI systems, focused on robot learning — 
 - [microsoft/onnxruntime#32588](https://github.com/microsoft/onnxruntime/pull/32588) — moved `kCutlassSafeMaskFilterValue` outside `USE_MEMORY_EFFICIENT_ATTENTION`
 - [tracel-ai/burn#5664](https://github.com/tracel-ai/burn/pull/5664) — fixed burn-store's PyTorch reader dropping tensors stored inside lists
 - [axolotl-ai-cloud/axolotl#4048](https://github.com/axolotl-ai-cloud/axolotl/pull/4048) — fixed `axolotl train` rejecting HTTPS config URLs the CLI docs say are supported
-- [dora-rs/dora#3515](https://github.com/dora-rs/dora/pull/3515) — credited contributor: flagged edge cases in `dora new` name validation, implemented and merged with credit
 - [robocurve/inspect-robots#450](https://github.com/robocurve/inspect-robots/pull/450) — warn when no scene completed cleanly instead of reporting a silent success
 - [ggml-org/llama.cpp#29179](https://github.com/ggml-org/llama.cpp/pull/29179) — guard `speaker_encoder_config` patch for the CustomVoice variant in qwen3tts
 - [hashgraph-online/awesome-ai-plugins#725](https://github.com/hashgraph-online/awesome-ai-plugins/pull/725) — added DHP (Durable Handoff Protocol) to the community plugins registry
