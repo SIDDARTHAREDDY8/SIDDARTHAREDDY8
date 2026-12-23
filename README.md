@@ -4,7 +4,8 @@ Software engineer building production AI systems, focused on robot learning — 
 
 ### My Open Source Contributions
 
-**Merged (48/50)**
+**Merged (49/50)**
+- [OctoMap/octomap#455](https://github.com/OctoMap/octomap/pull/455) — `registerTreeType` now rejects a different class registering an already-used tree type ID, so deserialization can no longer silently create trees of the wrong class
 - [NVIDIA/garak#2590](https://github.com/NVIDIA/garak/pull/2590) — `exploitation.SQLiSuccess` no longer scores "unsuccessful" replies as a successful SQL injection
 - [comet-ml/opik#8430](https://github.com/comet-ml/opik/pull/8430) — Python SDK trace-thread pagination now cursors on `thread_model_id` instead of `TraceThread.id`, so paging returns every thread once instead of repeating page 1 (maintainer dropped the backend files and verified on a real project)
 - [k2-fsa/sherpa-onnx#4378](https://github.com/k2-fsa/sherpa-onnx/pull/4378) — offline transducer model now verifies `vocab_size` against the joiner output width at load time, so a mismatched model pack fails fast instead of reading out of bounds during greedy decoding
