@@ -4,7 +4,7 @@ Software engineer building production AI systems, focused on robot learning — 
 
 ### My Open Source Contributions
 
-**Merged (50/50)**
+**Merged (50/100)**
 - [gazebosim/gz-math#928](https://github.com/gazebosim/gz-math/pull/928) — `Kmeans::Cluster()` no longer returns NaN centroids when duplicate observations leave a cluster empty; the empty cluster keeps its previous centroid (maintainer tested locally, backports to gz-math9/gz-math7/ign-math6 requested)
 - [OctoMap/octomap#455](https://github.com/OctoMap/octomap/pull/455) — `registerTreeType` now rejects a different class registering an already-used tree type ID, so deserialization can no longer silently create trees of the wrong class
 - [NVIDIA/garak#2590](https://github.com/NVIDIA/garak/pull/2590) — `exploitation.SQLiSuccess` no longer scores "unsuccessful" replies as a successful SQL injection
