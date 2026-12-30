@@ -4,7 +4,8 @@ Software engineer building production AI systems, focused on robot learning — 
 
 ### My Open Source Contributions
 
-**Merged (52/100)**
+**Merged (53/100)**
+- [realsenseai/librealsense#16316](https://github.com/realsenseai/librealsense/pull/16316) — added bounded farest-from-around hole-filling mode (mode 3) with a local-density gate, so clustered depth holes fill from surrounding valid pixels without propagating noise (maintainer validated on D415/D455/D585 images; LibCI passed)
 - [gazebosim/gz-math#936](https://github.com/gazebosim/gz-math/pull/936) — `DiffDriveOdometry::Update()` and `MecanumDriveOdometry::Update()` now return false without integrating wheel positions when called before `Init()`, matching `SwerveDriveOdometry` instead of producing a spurious pose jump
 - [pybind/pybind11#6389](https://github.com/pybind/pybind11/pull/6389) — `std::vector` caster no longer treats `__getitem__`-only (map-like, no `__len__`) objects as sequences, so overload resolution tries the next overload instead of raising `TypeError`
 - [gazebosim/gz-math#928](https://github.com/gazebosim/gz-math/pull/928) — `Kmeans::Cluster()` no longer returns NaN centroids when duplicate observations leave a cluster empty; the empty cluster keeps its previous centroid (maintainer tested locally, backports to gz-math9/gz-math7/ign-math6 requested)
