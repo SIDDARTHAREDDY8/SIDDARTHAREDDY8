@@ -4,7 +4,8 @@ Software engineer building production AI systems, focused on robot learning — 
 
 ### My Open Source Contributions
 
-**Merged (51/100)**
+**Merged (52/100)**
+- [gazebosim/gz-math#936](https://github.com/gazebosim/gz-math/pull/936) — `DiffDriveOdometry::Update()` and `MecanumDriveOdometry::Update()` now return false without integrating wheel positions when called before `Init()`, matching `SwerveDriveOdometry` instead of producing a spurious pose jump
 - [pybind/pybind11#6389](https://github.com/pybind/pybind11/pull/6389) — `std::vector` caster no longer treats `__getitem__`-only (map-like, no `__len__`) objects as sequences, so overload resolution tries the next overload instead of raising `TypeError`
 - [gazebosim/gz-math#928](https://github.com/gazebosim/gz-math/pull/928) — `Kmeans::Cluster()` no longer returns NaN centroids when duplicate observations leave a cluster empty; the empty cluster keeps its previous centroid (maintainer tested locally, backports to gz-math9/gz-math7/ign-math6 requested)
 - [OctoMap/octomap#455](https://github.com/OctoMap/octomap/pull/455) — `registerTreeType` now rejects a different class registering an already-used tree type ID, so deserialization can no longer silently create trees of the wrong class
